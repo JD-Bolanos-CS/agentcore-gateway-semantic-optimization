@@ -1,0 +1,29 @@
+# AWS AgentCore Gateway Semantic Search Optimization
+# Python 3.9+
+
+# AWS SDK
+boto3>=1.40.0
+botocore>=1.40.0
+
+# Vector Search
+faiss-cpu>=1.7.4  # Use faiss-gpu if GPU available
+numpy>=1.24.0
+
+# Testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Benchmarking
+locust>=2.15.0  # Load testing
+
+# Utilities
+python-dotenv>=1.0.0
+click>=8.1.0
+tqdm>=4.65.0  # Progress bars
+
+# Data handling
+pandas>=2.0.0  # For metrics analysis
+
+# Logging
+structlog>=23.1.0
